@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - EACT East Africa Cargo Transporters</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">EACT</span>
+                    <span class="logo-sub">East Africa Cargo Transporters</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="routes.html">Routes</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="contact.html" class="btn-nav">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch for your logistics needs across East Africa</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Our team is ready to assist you with all your logistics requirements across East Africa. Reach out to us through any of the channels below.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Headquarters</h3>
+                                <p>EACT Headquarters<br>Kampala, Uganda</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Phone Number</h3>
+                                <p>+256 700 000000<br>Mon-Fri: 8:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Email Address</h3>
+                                <p>info@eactlogistics.com<br>support@eactlogistics.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Business Hours</h3>
+                                <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 1:00 PM<br>Sunday: Emergency support only</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-contact">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Request a Quote</h2>
+                    <p>Fill out the form below and our team will contact you within 24 hours.</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cargo">Type of Cargo *</label>
+                            <select id="cargo" name="cargo" required>
+                                <option value="">Select cargo type</option>
+                                <option value="general">General Goods</option>
+                                <option value="perishable">Perishable Goods</option>
+                                <option value="hazardous">Hazardous Materials</option>
+                                <option value="fragile">Fragile Items</option>
+                                <option value="machinery">Machinery/Equipment</option>
+                                <option value="vehicles">Vehicles</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="route">Preferred Route</label>
+                            <select id="route" name="route">
+                                <option value="">Select route</option>
+                                <option value="kampala-nairobi">Kampala - Nairobi</option>
+                                <option value="kampala-mombasa">Kampala - Mombasa</option>
+                                <option value="kampala-dar">Kampala - Dar es Salaam</option>
+                                <option value="kampala-kigali">Kampala - Kigali</option>
+                                <option value="kampala-juba">Kampala - Juba</option>
+                                <option value="kampala-goma">Kampala - Goma</option>
+                                <option value="other-route">Other Route</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message / Additional Details *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Our Location</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div class="map-content">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>EACT Headquarters</h3>
+                        <p>Kampala, Uganda</p>
+                        <p>East Africa</p>
+                        <a href="https://maps.google.com/?q=Kampala,Uganda" target="_blank" class="btn btn-outline">View on Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regional Offices -->
+    <section class="regional-offices">
+        <div class="container">
+            <h2 class="section-title">Regional Contact Points</h2>
+            <div class="offices-grid">
+                <div class="office-card">
+                    <h3>Kenya Operations</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+                    <p><i class="fas fa-phone"></i> +254 700 000000</p>
+                    <p><i class="fas fa-envelope"></i> kenya@eactlogistics.com</p>
+                </div>
+                <div class="office-card">
+                    <h3>Tanzania Operations</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Dar es Salaam, Tanzania</p>
+                    <p><i class="fas fa-phone"></i> +255 700 000000</p>
+                    <p><i class="fas fa-envelope"></i> tanzania@eactlogistics.com</p>
+                </div>
+                <div class="office-card">
+                    <h3>Rwanda Operations</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</p>
+                    <p><i class="fas fa-phone"></i> +250 700 000000</p>
+                    <p><i class="fas fa-envelope"></i> rwanda@eactlogistics.com</p>
+                </div>
+                <div class="office-card">
+                    <h3>South Sudan Operations</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Juba, South Sudan</p>
+                    <p><i class="fas fa-phone"></i> +211 700 000000</p>
+                    <p><i class="fas fa-envelope"></i> southsudan@eactlogistics.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">EACT</div>
+                    <p class="footer-desc">East Africa Cargo Transporters - Your reliable logistics partner across East Africa since 2008.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="routes.html">Routes</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#road-freight">Road Freight Transport</a></li>
+                        <li><a href="services.html#cross-border">Cross-Border Transport</a></li>
+                        <li><a href="services.html#warehousing">Warehousing & Storage</a></li>
+                        <li><a href="services.html#customs">Customs Support</a></li>
+                        <li><a href="services.html#last-mile">Last-Mile Delivery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> EACT Headquarters, Kampala, Uganda</li>
+                        <li><i class="fas fa-phone"></i> +256 700 000000</li>
+                        <li><i class="fas fa-envelope"></i> info@eactlogistics.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 6:00 PM</li>
+                        <li><i class="fas fa-clock"></i> Sat: 9:00 AM - 1:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EACT - East Africa Cargo Transporters. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
